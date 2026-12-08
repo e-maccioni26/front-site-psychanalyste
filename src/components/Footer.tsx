@@ -40,7 +40,7 @@ const Footer = () => {
                 <div className="w-6 h-6 flex items-center justify-center mt-1">
                   <Image src="/images/icones/localisation.svg" alt="Adresse" width={18} height={18} />
                 </div>
-                <p className="text-sm text-black">29 Cours d&apos;Alsace-et-Lorraine, 33000 Bordeaux</p>
+                <p className="text-sm text-black">13 rue Lhote, 33000 Bordeaux</p>
               </div>
               
               <div className="flex items-start gap-3">

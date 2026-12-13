@@ -27,7 +27,7 @@ const Contact = () => {
                 <Image src="/images/icones/localisation.svg" alt="Adresse" width={32} height={32} />
               </div>
               <div>
-                <p className="font-bold text-lg">29 Cours d&apos;Alsace-et-Lorraine, 33000 Bordeaux</p>
+                <p className="font-bold text-lg">13 rue Lhote, 33000 Bordeaux</p>
               </div>
             </div>
             
@@ -54,11 +54,8 @@ const Contact = () => {
                 <Image src="/images/icones/calendar.svg" alt="Horaires" width={32} height={32} />
               </div>
               <div className="space-y-1">
-                <p className="font-bold">Lundi : 17h00 – 21h00</p>
-                <p className="font-bold">Mercredi : 9h30 – 12h30; 13h30 – 21h00</p>
-                <p className="font-bold">Jeudi : 9h30 – 12h30; 13h30 – 21h00</p>
-                <p className="font-bold">Vendredi : 09h30 –12h30; 13h30 – 21h00</p>
-                <p className="font-bold">Samedi : 10h00 –13h00; 14h00 – 20h00</p>
+                <p className="font-bold">Lundi - Vendredi : 10h--21h</p>
+                <p className="font-bold">Samedi : 10h - 13h</p>
               </div>
             </div>
           </div>
@@ -67,7 +64,7 @@ const Contact = () => {
         {/* Google Maps */}
         <div className="w-full lg:w-1/2 h-[450px] rounded-lg overflow-hidden shadow-lg">
           <iframe 
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2829.1940745406805!2d-0.5722752238109522!3d44.83798087500266!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd5527ce5cdafcc1%3A0xdcdaa239d1300aa7!2s29%20Cr%20d&#39;Alsace-et-Lorraine%2C%2033000%20Bordeaux!5e0!3m2!1sfr!2sfr!4v1746653032780!5m2!1sfr!2sfr" 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2828.8292259107793!2d-0.5813838237949213!3d44.845411074511844!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd5527debefb0151%3A0x8398c559bbe3f2df!2s13%20Rue%20Lhote%2C%2033000%20Bordeaux!5e0!3m2!1sfr!2sfr!4v1797196360542!5m2!1sfr!2sfr" 
             width="100%" 
             height="100%" 
             style={{border:0}} 
